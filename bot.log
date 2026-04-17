@@ -1,0 +1,109 @@
+2026-04-17 21:29:14,575 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-04-17 21:29:14,600 - discord_bot - INFO - Initializing database...
+2026-04-17 21:29:14,604 - discord_bot - INFO - Loading cogs...
+2026-04-17 21:29:14,619 - discord_bot - INFO - Loaded cog: automod
+2026-04-17 21:29:14,626 - discord_bot - INFO - Loaded cog: economy
+2026-04-17 21:29:14,632 - discord_bot - INFO - Loaded cog: games
+2026-04-17 21:29:14,640 - discord_bot - INFO - Loaded cog: hierarchy
+2026-04-17 21:29:14,645 - discord_bot - ERROR - Failed to load cog levels: Extension 'bot.cogs.levels' raised an error: CommandAlreadyRegistered: Command 'leaderboard' already registered.
+2026-04-17 21:29:14,651 - discord_bot - INFO - Loaded cog: logging_cog
+2026-04-17 21:29:14,659 - discord_bot - INFO - Loaded cog: moderation
+2026-04-17 21:29:14,666 - discord_bot - INFO - Loaded cog: role_manager
+2026-04-17 21:29:14,671 - discord_bot - INFO - Loaded cog: settings
+2026-04-17 21:29:14,678 - discord_bot - INFO - Loaded cog: tickets
+2026-04-17 21:29:14,689 - discord_bot - INFO - Loaded cog: utilities
+2026-04-17 21:29:14,694 - discord_bot - INFO - Loaded cog: welcome
+2026-04-17 21:29:14,694 - discord.client - INFO - logging in using static token
+2026-04-17 21:29:14,742 - discord_bot - INFO - Internal API starting on port 8081
+2026-04-17 21:36:51,448 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-04-17 21:36:51,452 - discord_bot - INFO - Initializing database...
+2026-04-17 21:36:51,464 - discord_bot - INFO - Loading cogs...
+2026-04-17 21:36:51,468 - discord_bot - INFO - Loaded cog: automod
+2026-04-17 21:36:51,470 - discord_bot - INFO - Loaded cog: economy
+2026-04-17 21:36:51,471 - discord_bot - INFO - Loaded cog: games
+2026-04-17 21:36:51,472 - discord_bot - INFO - Loaded cog: hierarchy
+2026-04-17 21:36:51,475 - discord_bot - ERROR - Failed to load cog levels: Extension 'bot.cogs.levels' raised an error: CommandAlreadyRegistered: Command 'leaderboard' already registered.
+2026-04-17 21:36:51,478 - discord_bot - INFO - Loaded cog: logging_cog
+2026-04-17 21:36:51,479 - discord_bot - INFO - Loaded cog: moderation
+2026-04-17 21:36:51,482 - discord_bot - INFO - Loaded cog: role_manager
+2026-04-17 21:36:51,483 - discord_bot - INFO - Loaded cog: settings
+2026-04-17 21:36:51,485 - discord_bot - INFO - Loaded cog: tickets
+2026-04-17 21:36:51,487 - discord_bot - INFO - Loaded cog: utilities
+2026-04-17 21:36:51,489 - discord_bot - INFO - Loaded cog: welcome
+2026-04-17 21:36:51,489 - discord.client - INFO - logging in using static token
+2026-04-17 21:36:51,528 - discord_bot - INFO - Internal API starting on port 8081
+2026-04-17 21:36:53,707 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 989a1739c41ce107ea495192f479e72e).
+2026-04-17 21:36:55,717 - discord_bot - INFO - Bot logged in as Logan#7905 (ID: 1494749511069991115)
+2026-04-17 21:36:55,717 - discord_bot - INFO - Connected to 2 guilds
+2026-04-17 21:36:57,035 - discord_bot - INFO - Synced 54 slash commands
+2026-04-17 21:40:12,617 - discord.client - ERROR - Ignoring exception in on_guild_channel_create
+Traceback (most recent call last):
+  File "C:\Users\Äèìà\AppData\Local\Programs\Python\Python311\Lib\site-packages\discord\client.py", line 441, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\Users\Äèìà\Desktop\DS BOT + SITE\bot\cogs\logging_cog.py", line 199, in on_guild_channel_create
+    await self.send_log(channel.guild, embed, 'channel_create')
+  File "C:\Users\Äèìà\Desktop\DS BOT + SITE\bot\cogs\logging_cog.py", line 40, in send_log
+    if not config or not config.log_channel_id:
+                         ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Äèìà\AppData\Local\Programs\Python\Python311\Lib\site-packages\sqlalchemy\orm\attributes.py", line 565, in __get__
+    return self.impl.get(state, dict_)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Äèìà\AppData\Local\Programs\Python\Python311\Lib\site-packages\sqlalchemy\orm\attributes.py", line 1085, in get
+    value = self._fire_loader_callables(state, key, passive)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Äèìà\AppData\Local\Programs\Python\Python311\Lib\site-packages\sqlalchemy\orm\attributes.py", line 1115, in _fire_loader_callables
+    return state._load_expired(state, passive)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Äèìà\AppData\Local\Programs\Python\Python311\Lib\site-packages\sqlalchemy\orm\state.py", line 798, in _load_expired
+    self.manager.expired_attribute_loader(self, toload, passive)
+  File "C:\Users\Äèìà\AppData\Local\Programs\Python\Python311\Lib\site-packages\sqlalchemy\orm\loading.py", line 1549, in load_scalar_attributes
+    raise orm_exc.DetachedInstanceError(
+sqlalchemy.orm.exc.DetachedInstanceError: Instance <LogConfig at 0x1af90fb5a10> is not bound to a Session; attribute refresh operation cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+2026-04-17 21:42:49,628 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-04-17 21:42:49,630 - discord_bot - INFO - Initializing database...
+2026-04-17 21:42:49,636 - discord_bot - INFO - Loading cogs...
+2026-04-17 21:42:49,643 - discord_bot - INFO - Loaded cog: automod
+2026-04-17 21:42:49,645 - discord_bot - INFO - Loaded cog: economy
+2026-04-17 21:42:49,649 - discord_bot - INFO - Loaded cog: games
+2026-04-17 21:42:49,653 - discord_bot - INFO - Loaded cog: hierarchy
+2026-04-17 21:42:49,656 - discord_bot - ERROR - Failed to load cog levels: Extension 'bot.cogs.levels' raised an error: CommandAlreadyRegistered: Command 'leaderboard' already registered.
+2026-04-17 21:42:49,658 - discord_bot - INFO - Loaded cog: logging_cog
+2026-04-17 21:42:49,662 - discord_bot - INFO - Loaded cog: moderation
+2026-04-17 21:42:49,665 - discord_bot - INFO - Loaded cog: role_manager
+2026-04-17 21:42:49,669 - discord_bot - INFO - Loaded cog: settings
+2026-04-17 21:42:49,671 - discord_bot - INFO - Loaded cog: tickets
+2026-04-17 21:42:49,676 - discord_bot - INFO - Loaded cog: utilities
+2026-04-17 21:42:49,679 - discord_bot - INFO - Loaded cog: welcome
+2026-04-17 21:42:49,680 - discord.client - INFO - logging in using static token
+2026-04-17 21:42:49,712 - discord_bot - INFO - Internal API starting on port 8081
+2026-04-17 21:42:51,463 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 0cbf8a6d87e11344ffbbd843c6d43d3c).
+2026-04-17 21:42:53,496 - discord_bot - INFO - Bot logged in as Logan#7905 (ID: 1494749511069991115)
+2026-04-17 21:42:53,496 - discord_bot - INFO - Connected to 2 guilds
+2026-04-17 21:42:53,925 - discord_bot - INFO - Synced 54 slash commands
+2026-04-17 21:44:58,918 - discord.app_commands.tree - ERROR - Ignoring exception in command 'sync-roles'
+Traceback (most recent call last):
+  File "C:\Users\Äèìà\AppData\Local\Programs\Python\Python311\Lib\site-packages\discord\app_commands\commands.py", line 827, in _do_call
+    return await self._callback(self.binding, interaction, **params)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Äèìà\Desktop\DS BOT + SITE\bot\cogs\role_manager.py", line 435, in sync_roles
+    results = await self.sync_roles(interaction.guild)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'Command' object is not callable
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Äèìà\AppData\Local\Programs\Python\Python311\Lib\site-packages\discord\app_commands\tree.py", line 1248, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "C:\Users\Äèìà\AppData\Local\Programs\Python\Python311\Lib\site-packages\discord\app_commands\commands.py", line 853, in _invoke_with_namespace
+    return await self._do_call(interaction, transformed_values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Äèìà\AppData\Local\Programs\Python\Python311\Lib\site-packages\discord\app_commands\commands.py", line 842, in _do_call
+    raise CommandInvokeError(self, e) from e
+discord.app_commands.errors.CommandInvokeError: Command 'sync-roles' raised an exception: TypeError: 'Command' object is not callable
+2026-04-17 22:46:38,390 - discord.gateway - WARNING - Shard ID None has stopped responding to the gateway. Closing and restarting.
+2026-04-17 22:46:39,652 - discord.gateway - INFO - Shard ID None session has been invalidated.
+2026-04-17 22:46:45,522 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 47934c69a1fd27445c79deedb3e5ea56).
+2026-04-17 22:46:47,549 - discord_bot - INFO - Bot logged in as Logan#7905 (ID: 1494749511069991115)
+2026-04-17 22:46:47,550 - discord_bot - INFO - Connected to 2 guilds
+2026-04-17 22:46:48,266 - discord_bot - INFO - Synced 54 slash commands
